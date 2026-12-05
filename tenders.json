@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05T01:44:28.694089+05:00",
+ "updated": "2026-12-05T07:53:57.165868+05:00",
  "stats": {
-  "total": 3067,
+  "total": 3066,
   "relevant": 117,
-  "new": 217,
+  "new": 218,
   "new_relevant": 13,
   "maybe": 40,
   "portals": 9
@@ -12,7 +12,7 @@
   {
    "name": "PPRA EPMS (Federal)",
    "url": "https://epms.ppra.gov.pk/public/tenders/active-tenders",
-   "count": 2092,
+   "count": 2093,
    "status": "ok"
   },
   {
@@ -54,7 +54,7 @@
   {
    "name": "PakistanTender.com (newspapers + all provinces)",
    "url": "https://pakistantender.com/punjab-tenders",
-   "count": 623,
+   "count": 618,
    "status": "ok"
   },
   {
@@ -186,32 +186,6 @@
   },
   {
    "source": "PakistanTender",
-   "id": "PakistanTender:30318",
-   "title": "Replacement and Refurbishment of Schindler Passenger Lifts at Supreme Court of Pakistan",
-   "url": "https://pakistantender.com/tender/30318/replacement-and-refurbishment-of-schindler-passenger-lifts-at-supreme-court-of-p",
-   "org": "Supreme Court of Pakistan",
-   "province": "Federal",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "Lift Elevator Travelator The Supreme Court of Pakistan invites bids for replacement of two (02) Schindler passenger lifts and refurbishment/reinstallation of one (01) existing…",
-   "relevant": true,
-   "maybe": false,
-   "score": 42,
-   "categories": [
-    "el"
-   ],
-   "category": "el",
-   "keywords": [
-    "elevator",
-    "lifts",
-    "passenger lift",
-    "travelator"
-   ],
-   "first_seen": "2026-12-05",
-   "isNew": true
-  },
-  {
-   "source": "PakistanTender",
    "id": "PakistanTender:28794",
    "title": "Replacement of Six Passenger Lifts at SBP Main Bank Building Karachi",
    "url": "https://pakistantender.com/tender/28794/replacement-of-six-passenger-lifts-at-sbp-main-bank-building-karachi",
@@ -235,6 +209,32 @@
    ],
    "first_seen": "2026-11-26",
    "isNew": false
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:30318",
+   "title": "Replacement and Refurbishment of Schindler Passenger Lifts at Supreme Court of Pakistan",
+   "url": "https://pakistantender.com/tender/30318/replacement-and-refurbishment-of-schindler-passenger-lifts-at-supreme-court-of-p",
+   "org": "Supreme Court of Pakistan",
+   "province": "Federal",
+   "posted": "",
+   "closing": "",
+   "type": "Lift Elevator Travelator The Supreme Court of Pakistan invites bids for replacement of two (02) Schindler passenger lifts and refurbishment/reinstallation of one (01) existing…",
+   "relevant": true,
+   "maybe": false,
+   "score": 42,
+   "categories": [
+    "el"
+   ],
+   "category": "el",
+   "keywords": [
+    "elevator",
+    "lifts",
+    "passenger lift",
+    "travelator"
+   ],
+   "first_seen": "2026-12-05",
+   "isNew": true
   },
   {
    "source": "PakistanTender",
@@ -495,31 +495,6 @@
    "isNew": false
   },
   {
-   "source": "PakistanTender",
-   "id": "PakistanTender:29837",
-   "title": "HVAC System Equipment for DHA City Karachi Technical Directorate",
-   "url": "https://pakistantender.com/tender/29837/hvac-system-equipment-for-dha-city-karachi-technical-directorate",
-   "org": "Pakistan Defence Officers Housing Authority (PDOHA) City Karachi",
-   "province": "Sindh",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "HVAC Pakistan Defence Officers Housing Authority (PDOHA) City Karachi invites sealed bids for the supply of Heating Ventilation Air Conditioner System Equipment for…",
-   "relevant": true,
-   "maybe": false,
-   "score": 30,
-   "categories": [
-    "hvac"
-   ],
-   "category": "hvac",
-   "keywords": [
-    "air condition",
-    "hvac",
-    "ventilation"
-   ],
-   "first_seen": "2026-12-01",
-   "isNew": false
-  },
-  {
    "source": "PPRA EPMS",
    "id": "PPRA EPMS:TS0000081156E",
    "title": "SUPPLY & INSTALLATION OF 30 KVA (PRIME RATING) DIESEL GENERATOR SET AT NBP HOOR MARKET BRANCH, KARACHI-SOUTH REGION.",
@@ -698,6 +673,31 @@
     "travelator"
    ],
    "first_seen": "2026-11-29",
+   "isNew": false
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:29837",
+   "title": "HVAC System Equipment for DHA City Karachi Technical Directorate",
+   "url": "https://pakistantender.com/tender/29837/hvac-system-equipment-for-dha-city-karachi-technical-directorate",
+   "org": "Pakistan Defence Officers Housing Authority (PDOHA) City Karachi",
+   "province": "Sindh",
+   "posted": "",
+   "closing": "",
+   "type": "HVAC Pakistan Defence Officers Housing Authority (PDOHA) City Karachi invites sealed bids for the supply of Heating Ventilation Air Conditioner System Equipment for…",
+   "relevant": true,
+   "maybe": false,
+   "score": 30,
+   "categories": [
+    "hvac"
+   ],
+   "category": "hvac",
+   "keywords": [
+    "air condition",
+    "hvac",
+    "ventilation"
+   ],
+   "first_seen": "2026-12-01",
    "isNew": false
   },
   {
@@ -2305,35 +2305,6 @@
    "isNew": false
   },
   {
-   "source": "PakistanTender",
-   "id": "PakistanTender:29190",
-   "title": "Supply of 25 kVA Distribution Transformers by MEPCO",
-   "url": "https://pakistantender.com/tender/29190/supply-of-25-kva-distribution-transformers-by-mepco",
-   "org": "Multan Electric Power Company (MEPCO)",
-   "province": "Punjab",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "Transformer Multan Electric Power Company (MEPCO) invites bids for the supply of 25 kVA distribution transformers under tender reference 134/27. This is a national…",
-   "relevant": true,
-   "maybe": false,
-   "score": 10,
-   "categories": [
-    "gen"
-   ],
-   "category": "gen",
-   "keywords": [
-    "kva"
-   ],
-   "first_seen": "2026-11-28",
-   "isNew": false,
-   "also": [
-    {
-     "source": "PakistanTender",
-     "url": "https://pakistantender.com/tender/29189/supply-of-100-kva-distribution-transformers-by-mepco"
-    }
-   ]
-  },
-  {
    "source": "PPRA EPMS",
    "id": "PPRA EPMS:TS0000081303E",
    "title": "Hiring of a firm for Independent Technical Vetting of Estimates, Proposals, Designs and Works of PD (C&O) and Chief Engineer (P&E), including Deposit Works, ELR, DOP and Other Electrical Works (HT or L T, as applicable)",
@@ -2919,6 +2890,35 @@
    ],
    "first_seen": "2026-11-26",
    "isNew": false
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:29190",
+   "title": "Supply of 25 kVA Distribution Transformers by MEPCO",
+   "url": "https://pakistantender.com/tender/29190/supply-of-25-kva-distribution-transformers-by-mepco",
+   "org": "Multan Electric Power Company (MEPCO)",
+   "province": "Punjab",
+   "posted": "",
+   "closing": "",
+   "type": "Transformer Multan Electric Power Company (MEPCO) invites bids for the supply of 25 kVA distribution transformers under tender reference 134/27. This is a national…",
+   "relevant": true,
+   "maybe": false,
+   "score": 10,
+   "categories": [
+    "gen"
+   ],
+   "category": "gen",
+   "keywords": [
+    "kva"
+   ],
+   "first_seen": "2026-11-28",
+   "isNew": false,
+   "also": [
+    {
+     "source": "PakistanTender",
+     "url": "https://pakistantender.com/tender/29189/supply-of-100-kva-distribution-transformers-by-mepco"
+    }
+   ]
   },
   {
    "source": "PakistanTender",
@@ -4012,6 +4012,39 @@
   },
   {
    "source": "EPADS Federal",
+   "id": "EPADS Federal:federal206946",
+   "title": "Repair & Maintenance of Control Room and allied building at 220kV Grid Station NGC Nishata...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/206946",
+   "org": "Senior Manager (Civil), Field Operations (North), NGP Gatti (General Manager Asset Management National Grid Company (NGC-North))",
+   "province": "Federal",
+   "posted": "2026-11-27",
+   "closing": "2026-12-08",
+   "type": "Works Single Stage-Two Envelope",
+   "relevant": false,
+   "maybe": false,
+   "score": 6,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-05",
+   "isNew": true,
+   "also": [
+    {
+     "source": "EPADS Federal",
+     "url": "https://epads.gov.pk/opportunities/federal/procurements/206961"
+    },
+    {
+     "source": "EPADS Federal",
+     "url": "https://epads.gov.pk/opportunities/federal/procurements/206826"
+    },
+    {
+     "source": "EPADS Federal",
+     "url": "https://epads.gov.pk/opportunities/federal/procurements/207093"
+    }
+   ]
+  },
+  {
+   "source": "EPADS Federal",
    "id": "EPADS Federal:federal206964",
    "title": "Repair & Maintenance of OLD and New Relay Building at 500kV Grid Statio NGC Gatti, Faisala...",
    "url": "https://epads.gov.pk/opportunities/federal/procurements/206964",
@@ -4027,21 +4060,7 @@
    "category": "",
    "keywords": [],
    "first_seen": "2026-12-04",
-   "isNew": false,
-   "also": [
-    {
-     "source": "EPADS Federal",
-     "url": "https://epads.gov.pk/opportunities/federal/procurements/206973"
-    },
-    {
-     "source": "EPADS Federal",
-     "url": "https://epads.gov.pk/opportunities/federal/procurements/206958"
-    },
-    {
-     "source": "EPADS Federal",
-     "url": "https://epads.gov.pk/opportunities/federal/procurements/206961"
-    }
-   ]
+   "isNew": false
   },
   {
    "source": "PakistanTender",
@@ -5284,12 +5303,12 @@
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal199710",
-   "title": "Miscellaneous Repair & Maintenance works at House No.4, Catt-II, St-11, in Sector I-8/1, I...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/199710",
+   "id": "EPADS Federal:federal199788",
+   "title": "Repair / Maintenance of House No 35 Catt-I ,St No,11 in Sector I-8/1, Islamabad",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/199788",
    "org": "Maintenance Division-II, Maintenance Directorate (Capital Development Authority (CDA))",
    "province": "Federal",
-   "posted": "2026-11-16",
+   "posted": "2026-11-17",
    "closing": "2026-12-07",
    "type": "Works Single Stage-One Envelope",
    "relevant": false,
@@ -5303,7 +5322,7 @@
    "also": [
     {
      "source": "EPADS Federal",
-     "url": "https://epads.gov.pk/opportunities/federal/procurements/199788"
+     "url": "https://epads.gov.pk/opportunities/federal/procurements/199710"
     }
    ]
   },
@@ -5670,31 +5689,6 @@
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal199950",
-   "title": "Repair / Maintenance & Renovation of Civil work of Emergency response center of Cares-1122...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/199950",
-   "org": "Maintenance Division-II, Maintenance Directorate (Capital Development Authority (CDA))",
-   "province": "Federal",
-   "posted": "2026-11-17",
-   "closing": "2026-12-08",
-   "type": "Works Single Stage-One Envelope",
-   "relevant": false,
-   "maybe": false,
-   "score": 4,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-04",
-   "isNew": false,
-   "also": [
-    {
-     "source": "PakistanTender",
-     "url": "https://pakistantender.com/tender/28054/repair-maintenance-renovation-of-emergency-response-center-by-cda"
-    }
-   ]
-  },
-  {
-   "source": "EPADS Federal",
    "id": "EPADS Federal:federal199917",
    "title": "Repair / Maintenance of House No.530-F St.71, G-6/4 Islamabad",
    "url": "https://epads.gov.pk/opportunities/federal/procurements/199917",
@@ -5715,6 +5709,31 @@
     {
      "source": "PakistanTender",
      "url": "https://pakistantender.com/tender/28055/repair-and-maintenance-of-house-no-530f-g64-islamabad-by-cda"
+    }
+   ]
+  },
+  {
+   "source": "EPADS Federal",
+   "id": "EPADS Federal:federal199950",
+   "title": "Repair / Maintenance & Renovation of Civil work of Emergency response center of Cares-1122...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/199950",
+   "org": "Maintenance Division-II, Maintenance Directorate (Capital Development Authority (CDA))",
+   "province": "Federal",
+   "posted": "2026-11-17",
+   "closing": "2026-12-08",
+   "type": "Works Single Stage-One Envelope",
+   "relevant": false,
+   "maybe": false,
+   "score": 4,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-04",
+   "isNew": false,
+   "also": [
+    {
+     "source": "PakistanTender",
+     "url": "https://pakistantender.com/tender/28054/repair-maintenance-renovation-of-emergency-response-center-by-cda"
     }
    ]
   },
@@ -8411,6 +8430,10 @@
     {
      "source": "PakistanTender",
      "url": "https://pakistantender.com/tender/30379/repair-of-office-building-by-regional-tax-office-islamabad"
+    },
+    {
+     "source": "PakistanTender",
+     "url": "https://pakistantender.com/tender/30379/repair-of-office-building-by-regional-tax-office-islamabad"
     }
    ]
   },
@@ -9082,13 +9105,7 @@
    "category": "",
    "keywords": [],
    "first_seen": "2026-12-05",
-   "isNew": true,
-   "also": [
-    {
-     "source": "PakistanTender",
-     "url": "https://pakistantender.com/tender/30203/it-equipment-provision-and-installation-for-nawaz-sharif-institute-of-cancer-tre"
-    }
-   ]
+   "isNew": true
   },
   {
    "source": "PakistanTender",
@@ -10109,6 +10126,25 @@
   },
   {
    "source": "EPADS Federal",
+   "id": "EPADS Federal:federal191226",
+   "title": "SPECIAL REPAIR OF ROOF TREATMENT OF (GPF OFFICE) STATICAL BRANCH AND STORE ACCOUNT BRANCH ...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/191226",
+   "org": "Chief Engineer/ Open Line (Pakistan Railways)",
+   "province": "Federal",
+   "posted": "2026-11-14",
+   "closing": "2026-12-07",
+   "type": "Works Single Stage-Two Envelope",
+   "relevant": false,
+   "maybe": false,
+   "score": 2,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-11-26",
+   "isNew": false
+  },
+  {
+   "source": "EPADS Federal",
    "id": "EPADS Federal:federal191241",
    "title": "ANNUAL REPAIR WORKS AT RAILWAY HEADQUARTER OFFICE LAHORE",
    "url": "https://epads.gov.pk/opportunities/federal/procurements/191241",
@@ -10147,21 +10183,21 @@
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal191226",
-   "title": "SPECIAL REPAIR OF ROOF TREATMENT OF (GPF OFFICE) STATICAL BRANCH AND STORE ACCOUNT BRANCH ...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/191226",
-   "org": "Chief Engineer/ Open Line (Pakistan Railways)",
+   "id": "EPADS Federal:federal200937",
+   "title": "Special repair to Quarter No.21 / I & J in residential colony at Kot Addu Railway station ...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/200937",
+   "org": "Pakistan Railways (Pakistan Railways)",
    "province": "Federal",
-   "posted": "2026-11-14",
+   "posted": "2026-11-17",
    "closing": "2026-12-07",
-   "type": "Works Single Stage-Two Envelope",
+   "type": "Works Single Stage-One Envelope",
    "relevant": false,
    "maybe": false,
    "score": 2,
    "categories": [],
    "category": "",
    "keywords": [],
-   "first_seen": "2026-11-26",
+   "first_seen": "2026-12-03",
    "isNew": false
   },
   {
@@ -10188,25 +10224,6 @@
    "id": "EPADS Federal:federal201252",
    "title": "RECONSTRUCTION OF WASHED AWAY WING WALL (KZLC END LEFT SIDE) AND REPAIR OF SUBSTRUCTURE O...",
    "url": "https://epads.gov.pk/opportunities/federal/procurements/201252",
-   "org": "Pakistan Railways (Pakistan Railways)",
-   "province": "Federal",
-   "posted": "2026-11-17",
-   "closing": "2026-12-07",
-   "type": "Works Single Stage-One Envelope",
-   "relevant": false,
-   "maybe": false,
-   "score": 2,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-03",
-   "isNew": false
-  },
-  {
-   "source": "EPADS Federal",
-   "id": "EPADS Federal:federal200937",
-   "title": "Special repair to Quarter No.21 / I & J in residential colony at Kot Addu Railway station ...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/200937",
    "org": "Pakistan Railways (Pakistan Railways)",
    "province": "Federal",
    "posted": "2026-11-17",
@@ -11014,14 +11031,14 @@
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal206931",
-   "title": "Re-Carpeting of Road Main Gate to Control House Building at 220KV Grid station NGC, Ludewa...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/206931",
-   "org": "Senior Manager (Civil), Field Operations (North), NGP Gatti (General Manager Asset Management National Grid Company (NGC-North))",
+   "id": "EPADS Federal:federal211455",
+   "title": "TENDER FOR CONST. OF 2X3 DUCT LINE WITH MANHOLES FROM G-8 MARKAZ TO CANCER HOSPITAL (PART-...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/211455",
+   "org": "Village Electrification (Islamabad Electric Supply Company (IESCO))",
    "province": "Federal",
-   "posted": "2026-11-27",
+   "posted": "2026-11-23",
    "closing": "2026-12-08",
-   "type": "Works Single Stage-Two Envelope",
+   "type": "Works Single Stage-One Envelope",
    "relevant": false,
    "maybe": false,
    "score": 2,
@@ -11033,22 +11050,18 @@
    "also": [
     {
      "source": "EPADS Federal",
-     "url": "https://epads.gov.pk/opportunities/federal/procurements/206826"
-    },
-    {
-     "source": "EPADS Federal",
-     "url": "https://epads.gov.pk/opportunities/federal/procurements/206946"
+     "url": "https://epads.gov.pk/opportunities/federal/procurements/211425"
     }
    ]
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal190365",
-   "title": "MINOR RENOVATION WORKS REQUIRED FOR CONSTRUCTION AND REPAIRING OF BOUNDARY WALLS AT NBP GU...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/190365",
-   "org": "National Bank of Pakistan (Engineering Wing Central)",
+   "id": "EPADS Federal:federal193776",
+   "title": "Repair of Colony Roads at Hydel Power Station Shadiwal, Gujrat",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/193776",
+   "org": "RE Hydel Power Station, Shadiwal (Water and Power Development Authority (WAPDA) / Member (Power))",
    "province": "Federal",
-   "posted": "2026-11-26",
+   "posted": "2026-11-11",
    "closing": "2026-12-08",
    "type": "Works Single Stage-One Envelope",
    "relevant": false,
@@ -11062,12 +11075,12 @@
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal193776",
-   "title": "Repair of Colony Roads at Hydel Power Station Shadiwal, Gujrat",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/193776",
-   "org": "RE Hydel Power Station, Shadiwal (Water and Power Development Authority (WAPDA) / Member (Power))",
+   "id": "EPADS Federal:federal190365",
+   "title": "MINOR RENOVATION WORKS REQUIRED FOR CONSTRUCTION AND REPAIRING OF BOUNDARY WALLS AT NBP GU...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/190365",
+   "org": "National Bank of Pakistan (Engineering Wing Central)",
    "province": "Federal",
-   "posted": "2026-11-11",
+   "posted": "2026-11-26",
    "closing": "2026-12-08",
    "type": "Works Single Stage-One Envelope",
    "relevant": false,
@@ -11130,25 +11143,6 @@
      "url": "https://pakistantender.com/tender/28327/supply-of-petrol-diesel-engine-oil-for-university-vehicles-and-tractors"
     }
    ]
-  },
-  {
-   "source": "PakistanTender",
-   "id": "PakistanTender:30243",
-   "title": "Repair of Machinery and Equipment and Purchase of Spare Parts by Jinnah Postgraduate Medical Centre",
-   "url": "https://pakistantender.com/tender/30243/repair-of-machinery-and-equipment-and-purchase-of-spare-parts-by-jinnah-postgrad",
-   "org": "Jinnah Postgraduate Medical Centre, Karachi",
-   "province": "Sindh",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "Medical Equipment Jinnah Postgraduate Medical Centre, Karachi, invites sealed bids for repair of machinery and equipment and purchase of spare parts and consumables. The tender…",
-   "relevant": false,
-   "maybe": false,
-   "score": 2,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-03",
-   "isNew": false
   },
   {
    "source": "PakistanTender",
@@ -21442,21 +21436,21 @@
   },
   {
    "source": "PakistanTender",
-   "id": "PakistanTender:27926",
-   "title": "Repair and Construction of Boundary Wall at DG Farm and Feed Resources Office Quetta",
-   "url": "https://pakistantender.com/tender/27926/repair-and-construction-of-boundary-wall-at-dg-farm-and-feed-resources-office-qu",
-   "org": "Director General Farms & Feed Resources, Balochistan",
-   "province": "Balochistan",
+   "id": "PakistanTender:30243",
+   "title": "Repair of Machinery and Equipment and Purchase of Spare Parts by Jinnah Postgraduate Medical Centre",
+   "url": "https://pakistantender.com/tender/30243/repair-of-machinery-and-equipment-and-purchase-of-spare-parts-by-jinnah-postgrad",
+   "org": "Jinnah Postgraduate Medical Centre, Karachi",
+   "province": "Sindh",
    "posted": "",
    "closing": "",
-   "type": "Renovation The Director General Farms & Feed Resources, Balochistan invites open competitive bids for the repair and construction of boundary wall around the DG Farm and…",
+   "type": "Medical Equipment Jinnah Postgraduate Medical Centre, Karachi, invites sealed bids for repair of machinery and equipment and purchase of spare parts and consumables. The tender…",
    "relevant": false,
    "maybe": false,
    "score": 2,
    "categories": [],
    "category": "",
    "keywords": [],
-   "first_seen": "2026-11-20",
+   "first_seen": "2026-12-03",
    "isNew": false
   },
   {
@@ -24100,25 +24094,6 @@
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal202278",
-   "title": "Implementation of ERP in TESCO",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/202278",
-   "org": "Tribal Electric Supply Company (Tribal Areas Electric Supply Company (TESCO))",
-   "province": "Federal",
-   "posted": "2026-11-23",
-   "closing": "2026-12-07",
-   "type": "Consultancy Services Single Stage-Two Envelope",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-11-23",
-   "isNew": false
-  },
-  {
-   "source": "EPADS Federal",
    "id": "EPADS Federal:federal200085",
    "title": "HIRING OF SAP CONSULTANCY SERVICES FIRM FOR DEVELOPING TRAINING MANUAL AND IMPARTING TRAI...",
    "url": "https://epads.gov.pk/opportunities/federal/procurements/200085",
@@ -24157,21 +24132,21 @@
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal211230",
-   "title": "TENDER FOR COLLECTION OF HT/LT STRUCTURE & HT/LT PC SPUN POLES FOR TEHSIL ATTOCK, HAZRO, H...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/211230",
-   "org": "Village Electrification (Islamabad Electric Supply Company (IESCO))",
+   "id": "EPADS Federal:federal202278",
+   "title": "Implementation of ERP in TESCO",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/202278",
+   "org": "Tribal Electric Supply Company (Tribal Areas Electric Supply Company (TESCO))",
    "province": "Federal",
    "posted": "2026-11-23",
    "closing": "2026-12-07",
-   "type": "Works Single Stage-One Envelope",
+   "type": "Consultancy Services Single Stage-Two Envelope",
    "relevant": false,
    "maybe": false,
    "score": 0,
    "categories": [],
    "category": "",
    "keywords": [],
-   "first_seen": "2026-12-02",
+   "first_seen": "2026-11-23",
    "isNew": false
   },
   {
@@ -24239,6 +24214,54 @@
   },
   {
    "source": "EPADS Federal",
+   "id": "EPADS Federal:federal211230",
+   "title": "TENDER FOR COLLECTION OF HT/LT STRUCTURE & HT/LT PC SPUN POLES FOR TEHSIL ATTOCK, HAZRO, H...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/211230",
+   "org": "Village Electrification (Islamabad Electric Supply Company (IESCO))",
+   "province": "Federal",
+   "posted": "2026-11-23",
+   "closing": "2026-12-07",
+   "type": "Works Single Stage-One Envelope",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-02",
+   "isNew": false
+  },
+  {
+   "source": "EPADS Federal",
+   "id": "EPADS Federal:federal214515",
+   "title": "Replacement of Normal/ Fog Type Disc Insulators with RTV Coated Disc Insulators for 220kV...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/214515",
+   "org": "Field Operations North Lahore, National Grid Company of Pakistan (General Manager (AM) North, NGC Lahore)",
+   "province": "Federal",
+   "posted": "2026-11-25",
+   "closing": "2026-12-07",
+   "type": "Works Single Stage-Two Envelope",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-05",
+   "isNew": true,
+   "also": [
+    {
+     "source": "EPADS Federal",
+     "url": "https://epads.gov.pk/opportunities/federal/procurements/214869"
+    },
+    {
+     "source": "EPADS Federal",
+     "url": "https://epads.gov.pk/opportunities/federal/procurements/216111"
+    }
+   ]
+  },
+  {
+   "source": "EPADS Federal",
    "id": "EPADS Federal:federal208272",
    "title": "NCB-272 construction of stone masonry retaining wall of location No. 42 (ZM-1) due to vuln...",
    "url": "https://epads.gov.pk/opportunities/federal/procurements/208272",
@@ -24277,35 +24300,6 @@
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal214869",
-   "title": "Replacement of Normal/ Fog Type Disc Insulators with RTV Coated Disc Insulators for 220kV ...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/214869",
-   "org": "Field Operations North Lahore, National Grid Company of Pakistan (General Manager (AM) North, NGC Lahore)",
-   "province": "Federal",
-   "posted": "2026-11-26",
-   "closing": "2026-12-07",
-   "type": "Works Single Stage-Two Envelope",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-05",
-   "isNew": true,
-   "also": [
-    {
-     "source": "EPADS Federal",
-     "url": "https://epads.gov.pk/opportunities/federal/procurements/216111"
-    },
-    {
-     "source": "EPADS Federal",
-     "url": "https://epads.gov.pk/opportunities/federal/procurements/214515"
-    }
-   ]
-  },
-  {
-   "source": "EPADS Federal",
    "id": "EPADS Federal:federal211308",
    "title": "NCB-273Construction of Tower&RCC Pile Foundation,Erection,stringing,dismantling& EMMP at 1...",
    "url": "https://epads.gov.pk/opportunities/federal/procurements/211308",
@@ -24341,50 +24335,6 @@
    "keywords": [],
    "first_seen": "2026-12-02",
    "isNew": false
-  },
-  {
-   "source": "EPADS Federal",
-   "id": "EPADS Federal:federal202695",
-   "title": "Surfacing / Carpeting of Roads at Mangla Dam Project Area including Mangla Colony",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/202695",
-   "org": "Resident Engineer (Civil) Office, WAPDA (Water and Power Development Authority (WAPDA) / Member (Water))",
-   "province": "Federal",
-   "posted": "2026-11-18",
-   "closing": "2026-12-07",
-   "type": "Works Single Stage-One Envelope",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-02",
-   "isNew": false
-  },
-  {
-   "source": "EPADS Federal",
-   "id": "EPADS Federal:federal202443",
-   "title": "Placing Gravel Fill at D/S Jari Dam (Phase-II)",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/202443",
-   "org": "Resident Engineer (Civil) Office, WAPDA (Water and Power Development Authority (WAPDA) / Member (Water))",
-   "province": "Federal",
-   "posted": "2026-11-18",
-   "closing": "2026-12-07",
-   "type": "Works Single Stage-One Envelope",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-05",
-   "isNew": true,
-   "also": [
-    {
-     "source": "EPADS Federal",
-     "url": "https://epads.gov.pk/opportunities/federal/procurements/202458"
-    }
-   ]
   },
   {
    "source": "EPADS Federal",
@@ -24467,6 +24417,50 @@
      "url": "https://epads.gov.pk/opportunities/federal/procurements/202437"
     }
    ]
+  },
+  {
+   "source": "EPADS Federal",
+   "id": "EPADS Federal:federal202458",
+   "title": "Placing Random fill D/S Main Dam old Pond Area (Phase-IV)",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/202458",
+   "org": "Resident Engineer (Civil) Office, WAPDA (Water and Power Development Authority (WAPDA) / Member (Water))",
+   "province": "Federal",
+   "posted": "2026-11-18",
+   "closing": "2026-12-07",
+   "type": "Works Single Stage-One Envelope",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-05",
+   "isNew": true,
+   "also": [
+    {
+     "source": "EPADS Federal",
+     "url": "https://epads.gov.pk/opportunities/federal/procurements/202443"
+    }
+   ]
+  },
+  {
+   "source": "EPADS Federal",
+   "id": "EPADS Federal:federal202695",
+   "title": "Surfacing / Carpeting of Roads at Mangla Dam Project Area including Mangla Colony",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/202695",
+   "org": "Resident Engineer (Civil) Office, WAPDA (Water and Power Development Authority (WAPDA) / Member (Water))",
+   "province": "Federal",
+   "posted": "2026-11-18",
+   "closing": "2026-12-07",
+   "type": "Works Single Stage-One Envelope",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-02",
+   "isNew": false
   },
   {
    "source": "EPADS Federal",
@@ -26719,6 +26713,25 @@
   },
   {
    "source": "PPRA EPMS",
+   "id": "PPRA EPMS:TS0000081248E",
+   "title": "Spec ATG FY-2026/2027",
+   "url": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081248E",
+   "org": "Ministry of Defence GS Branch Bahawalpur - Pakistan",
+   "province": "Federal",
+   "posted": "2026-11-28",
+   "closing": "2026-12-08",
+   "type": "18 Signal Battalion · Civil Goods · Case no.408/Accts/ATG",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-05",
+   "isNew": true
+  },
+  {
+   "source": "PPRA EPMS",
    "id": "PPRA EPMS:TS0000081269E",
    "title": "Fumigation and Pest/Rodent Control Services for 49 Binishells and 74 House-Type Godowns at TCP Pipri Godowns",
    "url": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000081269E",
@@ -28265,50 +28278,6 @@
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal211476",
-   "title": "TENDER FOR HT/LT STRUCTURE & PC SPUN POLES IN TEHSIL DINA, SOHAWA DISTRICT JEHLUM AND TEHS...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/211476",
-   "org": "Village Electrification (Islamabad Electric Supply Company (IESCO))",
-   "province": "Federal",
-   "posted": "2026-11-23",
-   "closing": "2026-12-08",
-   "type": "Works Single Stage-One Envelope",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "source": "EPADS Federal",
-   "id": "EPADS Federal:federal211425",
-   "title": "TENDER FOR CONST. OF 2X3 DUCT LINE WITH MANHOLES FROM G-8/1 TO JAMIA MASJID G-8 MARKAZ (PA...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/211425",
-   "org": "Village Electrification (Islamabad Electric Supply Company (IESCO))",
-   "province": "Federal",
-   "posted": "2026-11-23",
-   "closing": "2026-12-08",
-   "type": "Works Single Stage-One Envelope",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-05",
-   "isNew": true,
-   "also": [
-    {
-     "source": "EPADS Federal",
-     "url": "https://epads.gov.pk/opportunities/federal/procurements/211455"
-    }
-   ]
-  },
-  {
-   "source": "EPADS Federal",
    "id": "EPADS Federal:federal211494",
    "title": "TENDER FOR HT/LT STRUCTURE IRO PROPOSED 11-KV INDEP. FEEDER FOR ELECTRICAL VEHICLES STATIO...",
    "url": "https://epads.gov.pk/opportunities/federal/procurements/211494",
@@ -28347,6 +28316,25 @@
   },
   {
    "source": "EPADS Federal",
+   "id": "EPADS Federal:federal211476",
+   "title": "TENDER FOR HT/LT STRUCTURE & PC SPUN POLES IN TEHSIL DINA, SOHAWA DISTRICT JEHLUM AND TEHS...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/211476",
+   "org": "Village Electrification (Islamabad Electric Supply Company (IESCO))",
+   "province": "Federal",
+   "posted": "2026-11-23",
+   "closing": "2026-12-08",
+   "type": "Works Single Stage-One Envelope",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "source": "EPADS Federal",
    "id": "EPADS Federal:federal204468",
    "title": "Rehabilitation / Renovation works of B-Type Bungalow No. B-1 at 132 kV Grid Station Murree...",
    "url": "https://epads.gov.pk/opportunities/federal/procurements/204468",
@@ -28366,9 +28354,38 @@
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal206982",
-   "title": "Protection Measures to Tower No. 608 of 500kV Transmission Line Faisalabad West-Gatti. (FO...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/206982",
+   "id": "EPADS Federal:federal196521",
+   "title": "MINOR RENOVATION WORKS OF NBP ISLAMIC BANKING BRANCH, KOT LAKHNANA, JHANG, R.O PUNJAB CENT...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/196521",
+   "org": "National Bank of Pakistan (Engineering Wing Central)",
+   "province": "Federal",
+   "posted": "2026-11-26",
+   "closing": "2026-12-08",
+   "type": "Works Single Stage-One Envelope",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-05",
+   "isNew": true,
+   "also": [
+    {
+     "source": "EPADS Federal",
+     "url": "https://epads.gov.pk/opportunities/federal/procurements/195678"
+    },
+    {
+     "source": "EPADS Federal",
+     "url": "https://epads.gov.pk/opportunities/federal/procurements/196581"
+    }
+   ]
+  },
+  {
+   "source": "EPADS Federal",
+   "id": "EPADS Federal:federal207033",
+   "title": "Protection Measures to Tower No. 761 & 794 of 500kV Transmission Line Faisalabad West-Gatt...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/207033",
    "org": "Senior Manager (Civil), Field Operations (North), NGP Gatti (General Manager Asset Management National Grid Company (NGC-North))",
    "province": "Federal",
    "posted": "2026-11-27",
@@ -28385,70 +28402,26 @@
    "also": [
     {
      "source": "EPADS Federal",
-     "url": "https://epads.gov.pk/opportunities/federal/procurements/207075"
+     "url": "https://epads.gov.pk/opportunities/federal/procurements/207030"
     },
     {
      "source": "EPADS Federal",
-     "url": "https://epads.gov.pk/opportunities/federal/procurements/207072"
+     "url": "https://epads.gov.pk/opportunities/federal/procurements/207048"
     },
     {
      "source": "EPADS Federal",
-     "url": "https://epads.gov.pk/opportunities/federal/procurements/206979"
+     "url": "https://epads.gov.pk/opportunities/federal/procurements/207039"
     }
    ]
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal196938",
-   "title": "MINOR RENOVATION WORKS REQUIRED AT NBP ISLAMIC BANKING BRANCH, GHALLA MANDI, SIRANWALI, R...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/196938",
-   "org": "National Bank of Pakistan (Engineering Wing Central)",
+   "id": "EPADS Federal:federal158610",
+   "title": "PROVIDING /INSTALLATION OF STREET LIGHTS SYSTEM IN SECTOR C-14 STREET#01-24 & 6A, 7A, 17A,...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/158610",
+   "org": "Procurement and Contract Wing (Capital Development Authority (CDA))",
    "province": "Federal",
-   "posted": "2026-11-26",
-   "closing": "2026-12-08",
-   "type": "Works Single Stage-One Envelope",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-04",
-   "isNew": false
-  },
-  {
-   "source": "EPADS Federal",
-   "id": "EPADS Federal:federal196581",
-   "title": "MINOR RENOVATION WORKS OF NBP ISLAMIC BANKING BRANCH, JHANG ROAD, CHINIOT, R.O PUNJAB CENT...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/196581",
-   "org": "National Bank of Pakistan (Engineering Wing Central)",
-   "province": "Federal",
-   "posted": "2026-11-26",
-   "closing": "2026-12-08",
-   "type": "Works Single Stage-One Envelope",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-05",
-   "isNew": true,
-   "also": [
-    {
-     "source": "EPADS Federal",
-     "url": "https://epads.gov.pk/opportunities/federal/procurements/196521"
-    }
-   ]
-  },
-  {
-   "source": "EPADS Federal",
-   "id": "EPADS Federal:federal206286",
-   "title": "Providing & Laying RCC Trench covers in 132/200/500kV Switch yard at 500kV Grid station NG...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/206286",
-   "org": "Senior Manager (Civil), Field Operations (North), NGP Gatti (General Manager Asset Management National Grid Company (NGC-North))",
-   "province": "Federal",
-   "posted": "2026-11-27",
+   "posted": "2026-11-23",
    "closing": "2026-12-08",
    "type": "Works Single Stage-Two Envelope",
    "relevant": false,
@@ -28481,14 +28454,14 @@
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal196812",
-   "title": "MINOR RENOVATION WORKS OF NBP ISLAMIC BANKING BRANCH, NIA BAZAR, BHALWAL, R.O PUNJAB CENTR...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/196812",
-   "org": "National Bank of Pakistan (Engineering Wing Central)",
+   "id": "EPADS Federal:federal208080",
+   "title": "Construction of Perimeter Boundary wall around TSG training center Gatti Faisalabad (FO/CI...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/208080",
+   "org": "Senior Manager (Civil), Field Operations (North), NGP Gatti (General Manager Asset Management National Grid Company (NGC-North))",
    "province": "Federal",
-   "posted": "2026-11-26",
+   "posted": "2026-11-27",
    "closing": "2026-12-08",
-   "type": "Works Single Stage-One Envelope",
+   "type": "Works Single Stage-Two Envelope",
    "relevant": false,
    "maybe": false,
    "score": 0,
@@ -28500,9 +28473,9 @@
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal208080",
-   "title": "Construction of Perimeter Boundary wall around TSG training center Gatti Faisalabad (FO/CI...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/208080",
+   "id": "EPADS Federal:federal206286",
+   "title": "Providing & Laying RCC Trench covers in 132/200/500kV Switch yard at 500kV Grid station NG...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/206286",
    "org": "Senior Manager (Civil), Field Operations (North), NGP Gatti (General Manager Asset Management National Grid Company (NGC-North))",
    "province": "Federal",
    "posted": "2026-11-27",
@@ -28538,14 +28511,33 @@
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal158610",
-   "title": "PROVIDING /INSTALLATION OF STREET LIGHTS SYSTEM IN SECTOR C-14 STREET#01-24 & 6A, 7A, 17A,...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/158610",
-   "org": "Procurement and Contract Wing (Capital Development Authority (CDA))",
+   "id": "EPADS Federal:federal196938",
+   "title": "MINOR RENOVATION WORKS REQUIRED AT NBP ISLAMIC BANKING BRANCH, GHALLA MANDI, SIRANWALI, R...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/196938",
+   "org": "National Bank of Pakistan (Engineering Wing Central)",
    "province": "Federal",
-   "posted": "2026-11-23",
+   "posted": "2026-11-26",
    "closing": "2026-12-08",
-   "type": "Works Single Stage-Two Envelope",
+   "type": "Works Single Stage-One Envelope",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-04",
+   "isNew": false
+  },
+  {
+   "source": "EPADS Federal",
+   "id": "EPADS Federal:federal196812",
+   "title": "MINOR RENOVATION WORKS OF NBP ISLAMIC BANKING BRANCH, NIA BAZAR, BHALWAL, R.O PUNJAB CENTR...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/196812",
+   "org": "National Bank of Pakistan (Engineering Wing Central)",
+   "province": "Federal",
+   "posted": "2026-11-26",
+   "closing": "2026-12-08",
+   "type": "Works Single Stage-One Envelope",
    "relevant": false,
    "maybe": false,
    "score": 0,
@@ -28861,306 +28853,6 @@
   },
   {
    "source": "PakistanTender",
-   "id": "PakistanTender:30312",
-   "title": "Rehabilitation of Sewerage and Drainage System, Library Chowk to Khatam-e-Nabouat Chowk, Bahawalpur by WASA",
-   "url": "https://pakistantender.com/tender/30312/rehabilitation-of-sewerage-and-drainage-system-library-chowk-to-khatamenabouat-c",
-   "org": "Water and Sanitation Agency (WASA) Bahawalpur",
-   "province": "Punjab",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "Sewerage WASA Bahawalpur invites e-bids from eligible contractors and firms registered with the Punjab e-Procurement System, FBR and PRA, holding valid PEC licenses for…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-05",
-   "isNew": true,
-   "also": [
-    {
-     "source": "PakistanTender",
-     "url": "https://pakistantender.com/tender/28369/rehabilitation-of-sewerage-and-drainage-system-by-wasa-bahawalpur"
-    }
-   ]
-  },
-  {
-   "source": "PakistanTender",
-   "id": "PakistanTender:29188",
-   "title": "PVC 2/Core 10mm² Electrical Cable Supply by MEPCO",
-   "url": "https://pakistantender.com/tender/29188/pvc-2core-10mm-electrical-cable-supply-by-mepco",
-   "org": "Multan Electric Power Company (MEPCO)",
-   "province": "Punjab",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "Transmission Lines Multan Electric Power Company (MEPCO) invites bids for the supply of PVC 2/Core 10mm² (7/.052) electrical cable, reference 136/27. The procurement is conducted…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-11-28",
-   "isNew": false
-  },
-  {
-   "source": "PakistanTender",
-   "id": "PakistanTender:29187",
-   "title": "11 KV Dropout Cutout D-Fuse Fittings by Multan Electric Power Company",
-   "url": "https://pakistantender.com/tender/29187/11-kv-dropout-cutout-dfuse-fittings-by-multan-electric-power-company",
-   "org": "Multan Electric Power Company (MEPCO)",
-   "province": "Punjab",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "Transmission Lines Multan Electric Power Company (MEPCO) invites bids for the procurement of 11 KV Dropout Cutout (D-Fuse Fittings) under Standard Bidding Document reference…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-11-28",
-   "isNew": false
-  },
-  {
-   "source": "PakistanTender",
-   "id": "PakistanTender:29186",
-   "title": "Supply of Deadend Clamp (Osprey) by Multan Electric Power Company",
-   "url": "https://pakistantender.com/tender/29186/supply-of-deadend-clamp-osprey-by-multan-electric-power-company",
-   "org": "Multan Electric Power Company (MEPCO)",
-   "province": "Punjab",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "Transmission Lines Multan Electric Power Company (MEPCO) invites bids for the supply of Deadend Clamp (Osprey) under a single stage-one envelope procurement process. The tender…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-11-28",
-   "isNew": false,
-   "also": [
-    {
-     "source": "PakistanTender",
-     "url": "https://pakistantender.com/tender/29184/deadend-clamp-dog-procurement-by-multan-electric-power-company"
-    }
-   ]
-  },
-  {
-   "source": "PakistanTender",
-   "id": "PakistanTender:28560",
-   "title": "Electrical Welding and Anti-Rust Paint Application for 500KV Transmission Line by National Grid",
-   "url": "https://pakistantender.com/tender/28560/electrical-welding-and-antirust-paint-application-for-500kv-transmission-line-by",
-   "org": "Director General (Field Operation) North Multan, National Grid of Pakistan",
-   "province": "Punjab",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "Fabrication National Grid invites bids for electrical welding of tower nuts and bolts, and application of anti-rust paint up to 8 meters height on the 500KV Rahim Yar…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-11-24",
-   "isNew": false,
-   "also": [
-    {
-     "source": "PakistanTender",
-     "url": "https://pakistantender.com/tender/28559/electrical-welding-and-antirust-paint-application-for-500kv-transmission-line-by"
-    }
-   ]
-  },
-  {
-   "source": "PakistanTender",
-   "id": "PakistanTender:28449",
-   "title": "Construction of Parking Shed and Bituminous Carpeting, TUFF TILE",
-   "url": "https://pakistantender.com/tender/28449/construction-of-parking-shed-and-bituminous-carpeting-tuff-tile",
-   "org": "Municipal Corporation Multan",
-   "province": "Punjab",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "Fabrication Municipal Corporation Multan invites e-bids for the construction of parking shed, bituminous carpeting, and tuff tile work in District Kutchary, Multan,…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-11-24",
-   "isNew": false
-  },
-  {
-   "source": "PakistanTender",
-   "id": "PakistanTender:28420",
-   "title": "Anti-Fall Safety Net Fixing for Multan Sewerage Division by WASA",
-   "url": "https://pakistantender.com/tender/28420/antifall-safety-net-fixing-for-multan-sewerage-division-by-wasa",
-   "org": "Water and Sanitation Agency (WASA), Multan",
-   "province": "Punjab",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "General Order Water and Sanitation Agency (WASA), Multan invites bids from engineering firms and contractors for fixing of anti-fall safety net in Sub Division New Multan…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-11-24",
-   "isNew": false
-  },
-  {
-   "source": "PakistanTender",
-   "id": "PakistanTender:28170",
-   "title": "Renovation Works for DHA Branch Multan by Sindh Bank Limited",
-   "url": "https://pakistantender.com/tender/28170/renovation-works-for-dha-branch-multan-by-sindh-bank-limited",
-   "org": "Sindh Bank Limited",
-   "province": "Sindh",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "Renovation Sindh Bank Limited invites bids for renovation works at its DHA Branch in Multan, Sindh. The tender reference is SNDB/HO/ADMIN/TD/1562/2026. This bidding…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-11-21",
-   "isNew": false
-  },
-  {
-   "source": "PakistanTender",
-   "id": "PakistanTender:28437",
-   "title": "Pharmaceutical Reference Standards Framework Contract by Drugs Testing Laboratory Faisalabad",
-   "url": "https://pakistantender.com/tender/28437/pharmaceutical-reference-standards-framework-contract-by-drugs-testing-laborator",
-   "org": "Drugs Testing Laboratory Faisalabad",
-   "province": "Punjab",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "Lab Equipment The Drugs Testing Laboratory Faisalabad invites bids for a framework contract to procure pharmaceutical reference standards. The procuring agency is located at…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-11-24",
-   "isNew": false,
-   "also": [
-    {
-     "source": "PakistanTender",
-     "url": "https://pakistantender.com/tender/28436/framework-contract-for-laboratory-equipment-procurement-by-drugs-testing-laborat"
-    },
-    {
-     "source": "PakistanTender",
-     "url": "https://pakistantender.com/tender/27889/framework-contract-for-laboratory-chemicals-procurement-by-drugs-testing-laborat"
-    }
-   ]
-  },
-  {
-   "source": "PakistanTender",
-   "id": "PakistanTender:28417",
-   "title": "40-KW Off-Grid Hybrid Solar Energy System Procurement and Installation by GCT(W) Gujranwala",
-   "url": "https://pakistantender.com/tender/28417/40kw-offgrid-hybrid-solar-energy-system-procurement-and-installation-by-gctw-guj",
-   "org": "Government College of Technology (Women), Gujranwala",
-   "province": "Punjab",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "Solar Government College of Technology (Women), Gujranwala invites tenders for procurement and installation of a 40-KW off-grid hybrid solar energy backup system.…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-11-24",
-   "isNew": false
-  },
-  {
-   "source": "PakistanTender",
-   "id": "PakistanTender:27931",
-   "title": "Construction of Kach Hussanzai Toba Road by Executive Engineer Urban Planning Quetta",
-   "url": "https://pakistantender.com/tender/27931/construction-of-kach-hussanzai-toba-road-by-executive-engineer-urban-planning-qu",
-   "org": "Executive Engineer Urban Planning & Development Department Quetta Division",
-   "province": "Balochistan",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "Road & Highway The Executive Engineer Urban Planning & Development Department, Quetta Division invites open competitive bids for the construction of Kach Hussanzai Toba Road…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-11-20",
-   "isNew": false,
-   "also": [
-    {
-     "source": "PakistanTender",
-     "url": "https://pakistantender.com/tender/27927/construction-of-bt-road-drain-and-sewerage-line-by-executive-engineer-urban-plan"
-    }
-   ]
-  },
-  {
-   "source": "PakistanTender",
-   "id": "PakistanTender:28157",
-   "title": "Disposal of Condemned Assets by Peshawar Institute of Cardiology",
-   "url": "https://pakistantender.com/tender/28157/disposal-of-condemned-assets-by-peshawar-institute-of-cardiology",
-   "org": "Peshawar Institute of Cardiology, Medical Teaching Institute (PIC-MTI)",
-   "province": "Khyber Pakhtunkhwa",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "Scrap Peshawar Institute of Cardiology (PIC-MTI), a Khyber Pakhtunkhwa Health Department project, invites sealed bids for the disposal of condemned, unserviceable…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-11-21",
-   "isNew": false
-  },
-  {
-   "source": "PakistanTender",
-   "id": "PakistanTender:27515",
-   "title": "Supply of New Furniture for Officer and Unit Accommodation at Garrison Headquarters Peshawar",
-   "url": "https://pakistantender.com/tender/27515/supply-of-new-furniture-for-officer-and-unit-accommodation-at-garrison-headquart",
-   "org": "Garrison Commander Peshawar",
-   "province": "Khyber Pakhtunkhwa",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "Furniture Lump sum tender and running contract for supply of new furniture issued by Garrison Commander Peshawar under Capital Works and Specific Projects. The contract…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-11-17",
-   "isNew": false
-  },
-  {
-   "source": "PakistanTender",
-   "id": "PakistanTender:30319",
-   "title": "Consultant for National Day Care Fund Establishment by Ministry of Human Rights",
-   "url": "https://pakistantender.com/tender/30319/consultant-for-national-day-care-fund-establishment-by-ministry-of-human-rights",
-   "org": "Ministry of Human Rights, Islamabad (Development Wing)",
-   "province": "Federal",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "Management Consultancy The Ministry of Human Rights, Islamabad invites proposals for hiring a consultant to establish a National Day Care Fund and develop its operational framework.…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-05",
-   "isNew": true
-  },
-  {
-   "source": "PakistanTender",
    "id": "PakistanTender:28056",
    "title": "Tender For civil work",
    "url": "https://pakistantender.com/tender/28056/tender-for-civil-work",
@@ -29180,25 +28872,6 @@
   },
   {
    "source": "PakistanTender",
-   "id": "PakistanTender:27873",
-   "title": "Street Lighting Infrastructure Development Works at Allama Iqbal Industrial City Faisalabad",
-   "url": "https://pakistantender.com/tender/27873/street-lighting-infrastructure-development-works-at-allama-iqbal-industrial-city",
-   "org": "National Engineering Services Pakistan (Pvt.) Ltd, Environmental and Public Health Engineering Division",
-   "province": "Punjab",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "Lightening Tender for infrastructure development works involving street lighting installation at Allama Iqbal Industrial City, Faisalabad, Punjab. The contract is issued…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-11-20",
-   "isNew": false
-  },
-  {
-   "source": "PakistanTender",
    "id": "PakistanTender:27872",
    "title": "Construction of Priority Roads, Sewer Lines and Storm Water Drains in Faisalabad",
    "url": "https://pakistantender.com/tender/27872/construction-of-priority-roads-sewer-lines-and-storm-water-drains-in-faisalabad",
@@ -29207,25 +28880,6 @@
    "posted": "",
    "closing": "2026-12-08",
    "type": "Road & Highway The Faisalabad Industrial Estate Development & Management Company (FIEDMC) invites bids for construction of priority roads, sewer lines and storm water drains…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-11-20",
-   "isNew": false
-  },
-  {
-   "source": "PakistanTender",
-   "id": "PakistanTender:28052",
-   "title": "supply of dog feed ingredients and machinery oils for the financial year 2026/27.",
-   "url": "https://pakistantender.com/tender/28052/supply-of-dog-feed-ingredients-and-machinery-oils-for-the-financial-year-202627",
-   "org": "Army Canine Centre, Rawalpindi",
-   "province": "Punjab",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "General Order supply of dog feed ingredients and machinery oils for the financial year 2026/27.",
    "relevant": false,
    "maybe": false,
    "score": 0,
@@ -31750,6 +31404,25 @@
   },
   {
    "source": "PakistanTender",
+   "id": "PakistanTender:28097",
+   "title": "Road Rehabilitation Works in Rawalpindi District by Punjab Highways Department",
+   "url": "https://pakistantender.com/tender/28097/road-rehabilitation-works-in-rawalpindi-district-by-punjab-highways-department",
+   "org": "Punjab Highways Department, Executive Engineer Highways Division Rawalpindi",
+   "province": "Punjab",
+   "posted": "",
+   "closing": "2026-12-09",
+   "type": "Road & Highway Punjab Highways Department invites tenders from registered engineering firms and contractors for rehabilitation of two road schemes in Rawalpindi District on a…",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-11-21",
+   "isNew": false
+  },
+  {
+   "source": "PakistanTender",
    "id": "PakistanTender:29574",
    "title": "Procurement of New Desktop Rendering Computers by NESPAK",
    "url": "https://pakistantender.com/tender/29574/procurement-of-new-desktop-rendering-computers-by-nespak",
@@ -31861,25 +31534,6 @@
    "keywords": [],
    "first_seen": "2026-12-05",
    "isNew": true
-  },
-  {
-   "source": "PakistanTender",
-   "id": "PakistanTender:28097",
-   "title": "Road Rehabilitation Works in Rawalpindi District by Punjab Highways Department",
-   "url": "https://pakistantender.com/tender/28097/road-rehabilitation-works-in-rawalpindi-district-by-punjab-highways-department",
-   "org": "Punjab Highways Department, Executive Engineer Highways Division Rawalpindi",
-   "province": "Punjab",
-   "posted": "",
-   "closing": "2026-12-09",
-   "type": "Road & Highway Punjab Highways Department invites tenders from registered engineering firms and contractors for rehabilitation of two road schemes in Rawalpindi District on a…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-11-21",
-   "isNew": false
   },
   {
    "source": "PakistanTender",
@@ -36758,10 +36412,6 @@
     {
      "source": "PakistanTender",
      "url": "https://pakistantender.com/tender/29739/disposal-of-miscellaneous-scrap-items-at-zot-installation-karachi-by-pso"
-    },
-    {
-     "source": "PakistanTender",
-     "url": "https://pakistantender.com/tender/29736/disposal-of-miscellaneous-scrap-items-at-peshawar-islamabad-and-skardu-airports-"
     }
    ]
   },
@@ -36801,7 +36451,13 @@
    "category": "",
    "keywords": [],
    "first_seen": "2026-11-30",
-   "isNew": false
+   "isNew": false,
+   "also": [
+    {
+     "source": "PakistanTender",
+     "url": "https://pakistantender.com/tender/29736/disposal-of-miscellaneous-scrap-items-at-peshawar-islamabad-and-skardu-airports-"
+    }
+   ]
   },
   {
    "source": "PPRA EPMS",
@@ -37494,9 +37150,9 @@
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal215682",
+   "id": "EPADS Federal:federal215670",
    "title": "Consultancy Services for Feasibility Study, Master Planning, Detailed Designing and Prepar...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/215682",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/215670",
    "org": "Ministry of Federal Education and Professioanl Training (Daanish Schools)",
    "province": "Federal",
    "posted": "2026-11-27",
@@ -37513,15 +37169,15 @@
    "also": [
     {
      "source": "EPADS Federal",
-     "url": "https://epads.gov.pk/opportunities/federal/procurements/215694"
+     "url": "https://epads.gov.pk/opportunities/federal/procurements/215688"
     },
     {
      "source": "EPADS Federal",
-     "url": "https://epads.gov.pk/opportunities/federal/procurements/215658"
+     "url": "https://epads.gov.pk/opportunities/federal/procurements/215697"
     },
     {
      "source": "EPADS Federal",
-     "url": "https://epads.gov.pk/opportunities/federal/procurements/215670"
+     "url": "https://epads.gov.pk/opportunities/federal/procurements/215667"
     }
    ]
   },
@@ -49525,10 +49181,6 @@
     {
      "source": "PakistanTender",
      "url": "https://pakistantender.com/tender/30374/electromedical-equipment-for-orthopedic-department-by-fgpc-islamabad"
-    },
-    {
-     "source": "PakistanTender",
-     "url": "https://pakistantender.com/tender/28400/electromedical-equipment-for-anesthesia-department-by-federal-government-polycli"
     }
    ]
   },
@@ -53596,13 +53248,7 @@
    "category": "",
    "keywords": [],
    "first_seen": "2026-12-05",
-   "isNew": true,
-   "also": [
-    {
-     "source": "PakistanTender",
-     "url": "https://pakistantender.com/tender/28095/master-tender-document-for-single-stage-one-envelope-bidding-material-supply-for"
-    }
-   ]
+   "isNew": true
   },
   {
    "source": "PakistanTender",
@@ -57727,6 +57373,25 @@
   },
   {
    "source": "PakistanTender",
+   "id": "PakistanTender:30312",
+   "title": "Rehabilitation of Sewerage and Drainage System, Library Chowk to Khatam-e-Nabouat Chowk, Bahawalpur by WASA",
+   "url": "https://pakistantender.com/tender/30312/rehabilitation-of-sewerage-and-drainage-system-library-chowk-to-khatamenabouat-c",
+   "org": "Water and Sanitation Agency (WASA) Bahawalpur",
+   "province": "Punjab",
+   "posted": "",
+   "closing": "",
+   "type": "Sewerage WASA Bahawalpur invites e-bids from eligible contractors and firms registered with the Punjab e-Procurement System, FBR and PRA, holding valid PEC licenses for…",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-05",
+   "isNew": true
+  },
+  {
+   "source": "PakistanTender",
    "id": "PakistanTender:29679",
    "title": "Consultancy Services for CBD Regeneration and Detailed Engineering Design, Lahore",
    "url": "https://pakistantender.com/tender/29679/consultancy-services-for-cbd-regeneration-and-detailed-engineering-design-lahore",
@@ -57742,13 +57407,114 @@
    "category": "",
    "keywords": [],
    "first_seen": "2026-12-01",
+   "isNew": false
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:29188",
+   "title": "PVC 2/Core 10mm² Electrical Cable Supply by MEPCO",
+   "url": "https://pakistantender.com/tender/29188/pvc-2core-10mm-electrical-cable-supply-by-mepco",
+   "org": "Multan Electric Power Company (MEPCO)",
+   "province": "Punjab",
+   "posted": "",
+   "closing": "",
+   "type": "Transmission Lines Multan Electric Power Company (MEPCO) invites bids for the supply of PVC 2/Core 10mm² (7/.052) electrical cable, reference 136/27. The procurement is conducted…",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-11-28",
+   "isNew": false
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:29187",
+   "title": "11 KV Dropout Cutout D-Fuse Fittings by Multan Electric Power Company",
+   "url": "https://pakistantender.com/tender/29187/11-kv-dropout-cutout-dfuse-fittings-by-multan-electric-power-company",
+   "org": "Multan Electric Power Company (MEPCO)",
+   "province": "Punjab",
+   "posted": "",
+   "closing": "",
+   "type": "Transmission Lines Multan Electric Power Company (MEPCO) invites bids for the procurement of 11 KV Dropout Cutout (D-Fuse Fittings) under Standard Bidding Document reference…",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-11-28",
+   "isNew": false
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:29186",
+   "title": "Supply of Deadend Clamp (Osprey) by Multan Electric Power Company",
+   "url": "https://pakistantender.com/tender/29186/supply-of-deadend-clamp-osprey-by-multan-electric-power-company",
+   "org": "Multan Electric Power Company (MEPCO)",
+   "province": "Punjab",
+   "posted": "",
+   "closing": "",
+   "type": "Transmission Lines Multan Electric Power Company (MEPCO) invites bids for the supply of Deadend Clamp (Osprey) under a single stage-one envelope procurement process. The tender…",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-11-28",
    "isNew": false,
    "also": [
     {
      "source": "PakistanTender",
-     "url": "https://pakistantender.com/tender/29118/master-planning-and-detailed-engineering-design-consultancy-for-cbd-faisalabad"
+     "url": "https://pakistantender.com/tender/29184/deadend-clamp-dog-procurement-by-multan-electric-power-company"
     }
    ]
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:28560",
+   "title": "Electrical Welding and Anti-Rust Paint Application for 500KV Transmission Line by National Grid",
+   "url": "https://pakistantender.com/tender/28560/electrical-welding-and-antirust-paint-application-for-500kv-transmission-line-by",
+   "org": "Director General (Field Operation) North Multan, National Grid of Pakistan",
+   "province": "Punjab",
+   "posted": "",
+   "closing": "",
+   "type": "Fabrication National Grid invites bids for electrical welding of tower nuts and bolts, and application of anti-rust paint up to 8 meters height on the 500KV Rahim Yar…",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-11-24",
+   "isNew": false,
+   "also": [
+    {
+     "source": "PakistanTender",
+     "url": "https://pakistantender.com/tender/28559/electrical-welding-and-antirust-paint-application-for-500kv-transmission-line-by"
+    }
+   ]
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:28449",
+   "title": "Construction of Parking Shed and Bituminous Carpeting, TUFF TILE",
+   "url": "https://pakistantender.com/tender/28449/construction-of-parking-shed-and-bituminous-carpeting-tuff-tile",
+   "org": "Municipal Corporation Multan",
+   "province": "Punjab",
+   "posted": "",
+   "closing": "",
+   "type": "Fabrication Municipal Corporation Multan invites e-bids for the construction of parking shed, bituminous carpeting, and tuff tile work in District Kutchary, Multan,…",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-11-24",
+   "isNew": false
   },
   {
    "source": "PakistanTender",
@@ -57760,6 +57526,25 @@
    "posted": "",
    "closing": "",
    "type": "Road & Highway District Council Multan invites e-bids from PPRA-registered contractors and firms for three infrastructure schemes under the 2nd BI-Annual-2026 rates (2 July…",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-11-24",
+   "isNew": false
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:28420",
+   "title": "Anti-Fall Safety Net Fixing for Multan Sewerage Division by WASA",
+   "url": "https://pakistantender.com/tender/28420/antifall-safety-net-fixing-for-multan-sewerage-division-by-wasa",
+   "org": "Water and Sanitation Agency (WASA), Multan",
+   "province": "Punjab",
+   "posted": "",
+   "closing": "",
+   "type": "General Order Water and Sanitation Agency (WASA), Multan invites bids from engineering firms and contractors for fixing of anti-fall safety net in Sub Division New Multan…",
    "relevant": false,
    "maybe": false,
    "score": 0,
@@ -57834,6 +57619,25 @@
   },
   {
    "source": "PakistanTender",
+   "id": "PakistanTender:28170",
+   "title": "Renovation Works for DHA Branch Multan by Sindh Bank Limited",
+   "url": "https://pakistantender.com/tender/28170/renovation-works-for-dha-branch-multan-by-sindh-bank-limited",
+   "org": "Sindh Bank Limited",
+   "province": "Sindh",
+   "posted": "",
+   "closing": "",
+   "type": "Renovation Sindh Bank Limited invites bids for renovation works at its DHA Branch in Multan, Sindh. The tender reference is SNDB/HO/ADMIN/TD/1562/2026. This bidding…",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-11-21",
+   "isNew": false
+  },
+  {
+   "source": "PakistanTender",
    "id": "PakistanTender:29678",
    "title": "Master Planning and Detailed Engineering Design Services for CBD Faisalabad",
    "url": "https://pakistantender.com/tender/29678/master-planning-and-detailed-engineering-design-services-for-cbd-faisalabad",
@@ -57849,7 +57653,42 @@
    "category": "",
    "keywords": [],
    "first_seen": "2026-12-01",
-   "isNew": false
+   "isNew": false,
+   "also": [
+    {
+     "source": "PakistanTender",
+     "url": "https://pakistantender.com/tender/29118/master-planning-and-detailed-engineering-design-consultancy-for-cbd-faisalabad"
+    }
+   ]
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:28437",
+   "title": "Pharmaceutical Reference Standards Framework Contract by Drugs Testing Laboratory Faisalabad",
+   "url": "https://pakistantender.com/tender/28437/pharmaceutical-reference-standards-framework-contract-by-drugs-testing-laborator",
+   "org": "Drugs Testing Laboratory Faisalabad",
+   "province": "Punjab",
+   "posted": "",
+   "closing": "",
+   "type": "Lab Equipment The Drugs Testing Laboratory Faisalabad invites bids for a framework contract to procure pharmaceutical reference standards. The procuring agency is located at…",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-11-24",
+   "isNew": false,
+   "also": [
+    {
+     "source": "PakistanTender",
+     "url": "https://pakistantender.com/tender/28436/framework-contract-for-laboratory-equipment-procurement-by-drugs-testing-laborat"
+    },
+    {
+     "source": "PakistanTender",
+     "url": "https://pakistantender.com/tender/27889/framework-contract-for-laboratory-chemicals-procurement-by-drugs-testing-laborat"
+    }
+   ]
   },
   {
    "source": "PakistanTender",
@@ -57872,21 +57711,21 @@
   },
   {
    "source": "PakistanTender",
-   "id": "PakistanTender:28142",
-   "title": "Construction of Boundary Wall by Wheat Research Institute Faisalabad",
-   "url": "https://pakistantender.com/tender/28142/construction-of-boundary-wall-by-wheat-research-institute-faisalabad",
-   "org": "Wheat Research Institute, Faisalabad",
+   "id": "PakistanTender:27873",
+   "title": "Street Lighting Infrastructure Development Works at Allama Iqbal Industrial City Faisalabad",
+   "url": "https://pakistantender.com/tender/27873/street-lighting-infrastructure-development-works-at-allama-iqbal-industrial-city",
+   "org": "National Engineering Services Pakistan (Pvt.) Ltd, Environmental and Public Health Engineering Division",
    "province": "Punjab",
    "posted": "",
    "closing": "",
-   "type": "Renovation The Wheat Research Institute, Faisalabad invites bids for the construction of a boundary wall under K-Works at its premises. This is a National Competitive…",
+   "type": "Lightening Tender for infrastructure development works involving street lighting installation at Allama Iqbal Industrial City, Faisalabad, Punjab. The contract is issued…",
    "relevant": false,
    "maybe": false,
    "score": 0,
    "categories": [],
    "category": "",
    "keywords": [],
-   "first_seen": "2026-11-21",
+   "first_seen": "2026-11-20",
    "isNew": false
   },
   {
@@ -57948,40 +57787,40 @@
   },
   {
    "source": "PakistanTender",
-   "id": "PakistanTender:28294",
-   "title": "Library Furniture, Electronic and CCTV Items Procurement by Army Medical College",
-   "url": "https://pakistantender.com/tender/28294/library-furniture-electronic-and-cctv-items-procurement-by-army-medical-college",
-   "org": "Army Medical College, Rawalpindi",
+   "id": "PakistanTender:28052",
+   "title": "supply of dog feed ingredients and machinery oils for the financial year 2026/27.",
+   "url": "https://pakistantender.com/tender/28052/supply-of-dog-feed-ingredients-and-machinery-oils-for-the-financial-year-202627",
+   "org": "Army Canine Centre, Rawalpindi",
    "province": "Punjab",
    "posted": "",
    "closing": "",
-   "type": "General Order Army Medical College Rawalpindi invites sealed bids under PPRA Rules for procurement of Library Furniture items, Electronic and CCTV Items, and Miscellaneous…",
+   "type": "General Order supply of dog feed ingredients and machinery oils for the financial year 2026/27.",
    "relevant": false,
    "maybe": false,
    "score": 0,
    "categories": [],
    "category": "",
    "keywords": [],
-   "first_seen": "2026-11-22",
+   "first_seen": "2026-11-20",
    "isNew": false
   },
   {
    "source": "PakistanTender",
-   "id": "PakistanTender:28135",
-   "title": "Infrastructure and Street Construction Works by Punjab Local Government & CDD",
-   "url": "https://pakistantender.com/tender/28135/infrastructure-and-street-construction-works-by-punjab-local-government-cdd",
-   "org": "Local Government & Community Development Department, Civil Sub Division Rawalpindi",
+   "id": "PakistanTender:28417",
+   "title": "40-KW Off-Grid Hybrid Solar Energy System Procurement and Installation by GCT(W) Gujranwala",
+   "url": "https://pakistantender.com/tender/28417/40kw-offgrid-hybrid-solar-energy-system-procurement-and-installation-by-gctw-guj",
+   "org": "Government College of Technology (Women), Gujranwala",
    "province": "Punjab",
    "posted": "",
    "closing": "",
-   "type": "Road & Highway The Local Government & Community Development Department, Punjab invites item-wise rate tenders for two infrastructure projects in District Rawalpindi:…",
+   "type": "Solar Government College of Technology (Women), Gujranwala invites tenders for procurement and installation of a 40-KW off-grid hybrid solar energy backup system.…",
    "relevant": false,
    "maybe": false,
    "score": 0,
    "categories": [],
    "category": "",
    "keywords": [],
-   "first_seen": "2026-11-21",
+   "first_seen": "2026-11-24",
    "isNew": false
   },
   {
@@ -58001,25 +57840,6 @@
    "category": "",
    "keywords": [],
    "first_seen": "2026-11-22",
-   "isNew": false
-  },
-  {
-   "source": "PakistanTender",
-   "id": "PakistanTender:28119",
-   "title": "Procurement of Uniform Items for Visually Impaired Students by Govt. Institute for the Blind",
-   "url": "https://pakistantender.com/tender/28119/procurement-of-uniform-items-for-visually-impaired-students-by-govt-institute-fo",
-   "org": "Government Institute for the Blind, Gujranwala",
-   "province": "Punjab",
-   "posted": "",
-   "closing": "",
-   "type": "Uniform The Government Institute for the Blind, Gujranwala, District Gujranwala, invites e-tenders for the procurement of uniform items for visually impaired students…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-11-21",
    "isNew": false
   },
   {
@@ -58100,14 +57920,14 @@
   },
   {
    "source": "PakistanTender",
-   "id": "PakistanTender:27929",
-   "title": "Solar Water Supply System at Garden Town Quetta by Executive Engineer",
-   "url": "https://pakistantender.com/tender/27929/solar-water-supply-system-at-garden-town-quetta-by-executive-engineer",
+   "id": "PakistanTender:27931",
+   "title": "Construction of Kach Hussanzai Toba Road by Executive Engineer Urban Planning Quetta",
+   "url": "https://pakistantender.com/tender/27931/construction-of-kach-hussanzai-toba-road-by-executive-engineer-urban-planning-qu",
    "org": "Executive Engineer Urban Planning & Development Department Quetta Division",
    "province": "Balochistan",
    "posted": "",
    "closing": "",
-   "type": "Water Supply The Executive Engineer Urban Planning & Development Department Quetta Division invites open competitive bids for the procurement of a Solar Water Supply System…",
+   "type": "Road & Highway The Executive Engineer Urban Planning & Development Department, Quetta Division invites open competitive bids for the construction of Kach Hussanzai Toba Road…",
    "relevant": false,
    "maybe": false,
    "score": 0,
@@ -58119,14 +57939,14 @@
   },
   {
    "source": "PakistanTender",
-   "id": "PakistanTender:27923",
-   "title": "Construction of Roads, Tuff Tile, Sewerage and Solar Lights in Quetta by UPDD",
-   "url": "https://pakistantender.com/tender/27923/construction-of-roads-tuff-tile-sewerage-and-solar-lights-in-quetta-by-updd",
+   "id": "PakistanTender:27929",
+   "title": "Solar Water Supply System at Garden Town Quetta by Executive Engineer",
+   "url": "https://pakistantender.com/tender/27929/solar-water-supply-system-at-garden-town-quetta-by-executive-engineer",
    "org": "Executive Engineer Urban Planning & Development Department Quetta Division",
    "province": "Balochistan",
    "posted": "",
    "closing": "",
-   "type": "Road & Highway The Executive Engineer Urban Planning & Development Department Quetta Division invites open competitive bids for construction of B/T road, tuff tile and…",
+   "type": "Water Supply The Executive Engineer Urban Planning & Development Department Quetta Division invites open competitive bids for the procurement of a Solar Water Supply System…",
    "relevant": false,
    "maybe": false,
    "score": 0,
@@ -58191,6 +58011,139 @@
    "category": "",
    "keywords": [],
    "first_seen": "2026-12-02",
+   "isNew": false
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:28157",
+   "title": "Disposal of Condemned Assets by Peshawar Institute of Cardiology",
+   "url": "https://pakistantender.com/tender/28157/disposal-of-condemned-assets-by-peshawar-institute-of-cardiology",
+   "org": "Peshawar Institute of Cardiology, Medical Teaching Institute (PIC-MTI)",
+   "province": "Khyber Pakhtunkhwa",
+   "posted": "",
+   "closing": "",
+   "type": "Scrap Peshawar Institute of Cardiology (PIC-MTI), a Khyber Pakhtunkhwa Health Department project, invites sealed bids for the disposal of condemned, unserviceable…",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-11-21",
+   "isNew": false
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:27515",
+   "title": "Supply of New Furniture for Officer and Unit Accommodation at Garrison Headquarters Peshawar",
+   "url": "https://pakistantender.com/tender/27515/supply-of-new-furniture-for-officer-and-unit-accommodation-at-garrison-headquart",
+   "org": "Garrison Commander Peshawar",
+   "province": "Khyber Pakhtunkhwa",
+   "posted": "",
+   "closing": "",
+   "type": "Furniture Lump sum tender and running contract for supply of new furniture issued by Garrison Commander Peshawar under Capital Works and Specific Projects. The contract…",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-11-17",
+   "isNew": false
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:30319",
+   "title": "Consultant for National Day Care Fund Establishment by Ministry of Human Rights",
+   "url": "https://pakistantender.com/tender/30319/consultant-for-national-day-care-fund-establishment-by-ministry-of-human-rights",
+   "org": "Ministry of Human Rights, Islamabad (Development Wing)",
+   "province": "Federal",
+   "posted": "",
+   "closing": "",
+   "type": "Management Consultancy The Ministry of Human Rights, Islamabad invites proposals for hiring a consultant to establish a National Day Care Fund and develop its operational framework.…",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-05",
+   "isNew": true
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:28142",
+   "title": "Construction of Boundary Wall by Wheat Research Institute Faisalabad",
+   "url": "https://pakistantender.com/tender/28142/construction-of-boundary-wall-by-wheat-research-institute-faisalabad",
+   "org": "Wheat Research Institute, Faisalabad",
+   "province": "Punjab",
+   "posted": "",
+   "closing": "",
+   "type": "Renovation The Wheat Research Institute, Faisalabad invites bids for the construction of a boundary wall under K-Works at its premises. This is a National Competitive…",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-11-21",
+   "isNew": false
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:28294",
+   "title": "Library Furniture, Electronic and CCTV Items Procurement by Army Medical College",
+   "url": "https://pakistantender.com/tender/28294/library-furniture-electronic-and-cctv-items-procurement-by-army-medical-college",
+   "org": "Army Medical College, Rawalpindi",
+   "province": "Punjab",
+   "posted": "",
+   "closing": "",
+   "type": "General Order Army Medical College Rawalpindi invites sealed bids under PPRA Rules for procurement of Library Furniture items, Electronic and CCTV Items, and Miscellaneous…",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-11-22",
+   "isNew": false
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:28135",
+   "title": "Infrastructure and Street Construction Works by Punjab Local Government & CDD",
+   "url": "https://pakistantender.com/tender/28135/infrastructure-and-street-construction-works-by-punjab-local-government-cdd",
+   "org": "Local Government & Community Development Department, Civil Sub Division Rawalpindi",
+   "province": "Punjab",
+   "posted": "",
+   "closing": "",
+   "type": "Road & Highway The Local Government & Community Development Department, Punjab invites item-wise rate tenders for two infrastructure projects in District Rawalpindi:…",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-11-21",
+   "isNew": false
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:28119",
+   "title": "Procurement of Uniform Items for Visually Impaired Students by Govt. Institute for the Blind",
+   "url": "https://pakistantender.com/tender/28119/procurement-of-uniform-items-for-visually-impaired-students-by-govt-institute-fo",
+   "org": "Government Institute for the Blind, Gujranwala",
+   "province": "Punjab",
+   "posted": "",
+   "closing": "",
+   "type": "Uniform The Government Institute for the Blind, Gujranwala, District Gujranwala, invites e-tenders for the procurement of uniform items for visually impaired students…",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-11-21",
    "isNew": false
   },
   {
@@ -58736,25 +58689,6 @@
   },
   {
    "source": "PakistanTender",
-   "id": "PakistanTender:28703",
-   "title": "Supply of Medical, Dialysis, and Support Services for THQ Hospital Samundri",
-   "url": "https://pakistantender.com/tender/28703/supply-of-medical-dialysis-and-support-services-for-thq-hospital-samundri",
-   "org": "THQ Hospital Samundri, Faisalabad",
-   "province": "Punjab",
-   "posted": "",
-   "closing": "2026-12-08",
-   "type": "General Order THQ Hospital Samundri, Faisalabad invites e-bids for nine framework contracts covering supply of medical equipment, dialysis items, medicines, transportation,…",
-   "relevant": false,
-   "maybe": false,
-   "score": -11,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-11-25",
-   "isNew": false
-  },
-  {
-   "source": "PakistanTender",
    "id": "PakistanTender:28411",
    "title": "Medicine, Surgical Items, Oxygen and X-Ray Films Supply by THQ Hospital Noorpur Thal",
    "url": "https://pakistantender.com/tender/28411/medicine-surgical-items-oxygen-and-xray-films-supply-by-thq-hospital-noorpur-tha",
@@ -58985,6 +58919,25 @@
    "category": "",
    "keywords": [],
    "first_seen": "2026-12-01",
+   "isNew": false
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:28703",
+   "title": "Supply of Medical, Dialysis, and Support Services for THQ Hospital Samundri",
+   "url": "https://pakistantender.com/tender/28703/supply-of-medical-dialysis-and-support-services-for-thq-hospital-samundri",
+   "org": "THQ Hospital Samundri, Faisalabad",
+   "province": "Punjab",
+   "posted": "",
+   "closing": "",
+   "type": "General Order THQ Hospital Samundri, Faisalabad invites e-bids for nine framework contracts covering supply of medical equipment, dialysis items, medicines, transportation,…",
+   "relevant": false,
+   "maybe": false,
+   "score": -11,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-11-25",
    "isNew": false
   },
   {
@@ -61755,7 +61708,7 @@
   }
  ],
  "notify_log": {
-  "at": "2026-12-05T01:44:28.694089+05:00",
+  "at": "2026-12-05T07:53:57.165868+05:00",
   "entries": []
  }
 }
