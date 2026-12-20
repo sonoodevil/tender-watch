@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T17:04:31.151279+05:00",
+ "updated": "2026-12-20T22:16:25.828202+05:00",
  "stats": {
-  "total": 3147,
-  "relevant": 151,
-  "new": 30,
-  "new_relevant": 4,
+  "total": 3151,
+  "relevant": 152,
+  "new": 35,
+  "new_relevant": 5,
   "maybe": 54,
   "portals": 9
  },
@@ -12,7 +12,7 @@
   {
    "name": "PPRA EPMS (Federal)",
    "url": "https://epms.ppra.gov.pk/public/tenders/active-tenders",
-   "count": 2199,
+   "count": 2203,
    "status": "ok"
   },
   {
@@ -54,7 +54,7 @@
   {
    "name": "PakistanTender.com (newspapers + all provinces)",
    "url": "https://pakistantender.com/punjab-tenders",
-   "count": 663,
+   "count": 665,
    "status": "ok"
   },
   {
@@ -495,31 +495,6 @@
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal223218",
-   "title": "UP-GRADATIOIN / MODIFICATION AND MAINTENANCE OF EQUIPMENTS INSTALLED IN COOLING TOWER AT P...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/223218",
-   "org": "Deputy Director (E&M) (E&M Parliament House)",
-   "province": "Federal",
-   "posted": "2026-12-04",
-   "closing": "",
-   "type": "Works Single Stage-One Envelope",
-   "relevant": true,
-   "maybe": false,
-   "score": 32,
-   "categories": [
-    "hvac",
-    "mep"
-   ],
-   "category": "hvac",
-   "keywords": [
-    "cooling tower",
-    "e&m"
-   ],
-   "first_seen": "2026-12-18",
-   "isNew": false
-  },
-  {
-   "source": "EPADS Federal",
    "id": "EPADS Federal:federal223515",
    "title": "REPLACEMNT OF AUTO CHANGEOVER SWITCH AT PARLIAMENT HOUSE, BUILDING, ISLAMABAD",
    "url": "https://epads.gov.pk/opportunities/federal/procurements/223515",
@@ -538,6 +513,31 @@
    "category": "gen",
    "keywords": [
     "changeover switch",
+    "e&m"
+   ],
+   "first_seen": "2026-12-18",
+   "isNew": false
+  },
+  {
+   "source": "EPADS Federal",
+   "id": "EPADS Federal:federal223218",
+   "title": "UP-GRADATIOIN / MODIFICATION AND MAINTENANCE OF EQUIPMENTS INSTALLED IN COOLING TOWER AT P...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/223218",
+   "org": "Deputy Director (E&M) (E&M Parliament House)",
+   "province": "Federal",
+   "posted": "2026-12-04",
+   "closing": "",
+   "type": "Works Single Stage-One Envelope",
+   "relevant": true,
+   "maybe": false,
+   "score": 32,
+   "categories": [
+    "hvac",
+    "mep"
+   ],
+   "category": "hvac",
+   "keywords": [
+    "cooling tower",
     "e&m"
    ],
    "first_seen": "2026-12-18",
@@ -1346,6 +1346,30 @@
   },
   {
    "source": "PakistanTender",
+   "id": "PakistanTender:32853",
+   "title": "Supply of Critical Spare Parts for Uniflair Chillers by NADRA",
+   "url": "https://pakistantender.com/tender/32853/supply-of-critical-spare-parts-for-uniflair-chillers-by-nadra",
+   "org": "National Database and Registration Authority (NADRA)",
+   "province": "Federal",
+   "posted": "",
+   "closing": "2026-12-24",
+   "type": "HVAC NADRA (National Database and Registration Authority) invites bids for the supply of critical spare parts for end-of-life and end-of-support Uniflair chillers…",
+   "relevant": true,
+   "maybe": false,
+   "score": 20,
+   "categories": [
+    "hvac"
+   ],
+   "category": "hvac",
+   "keywords": [
+    "chillers",
+    "hvac"
+   ],
+   "first_seen": "2026-12-20",
+   "isNew": true
+  },
+  {
+   "source": "PakistanTender",
    "id": "PakistanTender:31627",
    "title": "Tender For Different items and Services",
    "url": "https://pakistantender.com/tender/31627/tender-for-different-items-and-services",
@@ -1611,9 +1635,9 @@
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal222753",
-   "title": "ELECTRIFICATION / WIRING OF HOUSE NO.26 AT MINISTER ENCLAVE F-5, ISLAMABAD.",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/222753",
+   "id": "EPADS Federal:federal223596",
+   "title": "ELECTRIFICATION / WIRING OF HOUSE NO.27 AT MINISTER ENCLAVE F-5, ISLAMABAD",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/223596",
    "org": "Deputy Director (E&M) (E&M Parliament House)",
    "province": "Federal",
    "posted": "2026-12-04",
@@ -1634,7 +1658,7 @@
    "also": [
     {
      "source": "EPADS Federal",
-     "url": "https://epads.gov.pk/opportunities/federal/procurements/223596"
+     "url": "https://epads.gov.pk/opportunities/federal/procurements/222753"
     }
    ]
   },
@@ -14721,7 +14745,13 @@
    "category": "",
    "keywords": [],
    "first_seen": "2026-12-18",
-   "isNew": false
+   "isNew": false,
+   "also": [
+    {
+     "source": "PakistanTender",
+     "url": "https://pakistantender.com/tender/32854/procurement-of-office-furniture-by-comsats-university-islamabad"
+    }
+   ]
   },
   {
    "source": "PPRA EPMS",
@@ -21087,44 +21117,6 @@
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal196608",
-   "title": "PROVIDING AND LAYING OF FLOOR TILES IN OFFICES/ROOMS OF CABINET DIVISION AT CABINET BLOCK ...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/196608",
-   "org": "Maintenance Civil Division (Capital Development Authority (CDA))",
-   "province": "Federal",
-   "posted": "2026-12-11",
-   "closing": "",
-   "type": "Works Single Stage-One Envelope",
-   "relevant": false,
-   "maybe": false,
-   "score": 2,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-18",
-   "isNew": false
-  },
-  {
-   "source": "EPADS Federal",
-   "id": "EPADS Federal:federal196842",
-   "title": "PAINTING OF WALLS & POLISHING OF DOORS IN CORRIDORS FIRST & SECOND FLOOR OF ESTABLISHMENT ...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/196842",
-   "org": "Maintenance Civil Division (Capital Development Authority (CDA))",
-   "province": "Federal",
-   "posted": "2026-12-11",
-   "closing": "",
-   "type": "Works Single Stage-One Envelope",
-   "relevant": false,
-   "maybe": false,
-   "score": 2,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-18",
-   "isNew": false
-  },
-  {
-   "source": "EPADS Federal",
    "id": "EPADS Federal:federal198162",
    "title": "RENOVATION /UP GRADATION OF WASH ROOMS IN PRIME MINISTER'S PUBLIC AFFAIRS & GRIEVANCES WIN...",
    "url": "https://epads.gov.pk/opportunities/federal/procurements/198162",
@@ -21147,6 +21139,44 @@
    "id": "EPADS Federal:federal198330",
    "title": "Renovation of Office for Physician to President and Conference Room at Aiwan-e-Sadr Islama...",
    "url": "https://epads.gov.pk/opportunities/federal/procurements/198330",
+   "org": "Maintenance Civil Division (Capital Development Authority (CDA))",
+   "province": "Federal",
+   "posted": "2026-12-11",
+   "closing": "",
+   "type": "Works Single Stage-One Envelope",
+   "relevant": false,
+   "maybe": false,
+   "score": 2,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-18",
+   "isNew": false
+  },
+  {
+   "source": "EPADS Federal",
+   "id": "EPADS Federal:federal196608",
+   "title": "PROVIDING AND LAYING OF FLOOR TILES IN OFFICES/ROOMS OF CABINET DIVISION AT CABINET BLOCK ...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/196608",
+   "org": "Maintenance Civil Division (Capital Development Authority (CDA))",
+   "province": "Federal",
+   "posted": "2026-12-11",
+   "closing": "",
+   "type": "Works Single Stage-One Envelope",
+   "relevant": false,
+   "maybe": false,
+   "score": 2,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-18",
+   "isNew": false
+  },
+  {
+   "source": "EPADS Federal",
+   "id": "EPADS Federal:federal196842",
+   "title": "PAINTING OF WALLS & POLISHING OF DOORS IN CORRIDORS FIRST & SECOND FLOOR OF ESTABLISHMENT ...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/196842",
    "org": "Maintenance Civil Division (Capital Development Authority (CDA))",
    "province": "Federal",
    "posted": "2026-12-11",
@@ -37779,7 +37809,13 @@
    "category": "",
    "keywords": [],
    "first_seen": "2026-12-18",
-   "isNew": false
+   "isNew": false,
+   "also": [
+    {
+     "source": "PakistanTender",
+     "url": "https://pakistantender.com/tender/32855/collection-of-toll-tax-on-kalabagh-railcumroad-bridge-by-pakistan-railways"
+    }
+   ]
   },
   {
    "source": "PPRA EPMS",
@@ -45920,6 +45956,69 @@
   },
   {
    "source": "PPRA EPMS",
+   "id": "PPRA EPMS:TS0000083135E",
+   "title": "SERIES PARTNERSHIP RIGHTS FOR INTERNATIONAL HOME SERIES/TOURNAMENTS OF THE PAKISTAN CRICKET TEAM JAN - MAR 2027",
+   "url": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000083135E",
+   "org": "Pakistan Cricket Board Procurement Department Pakistan Cricket Board (PCB) Lahore - Pakistan",
+   "province": "Federal",
+   "posted": "2026-12-20",
+   "closing": "2026-12-30",
+   "type": "Services · D12279",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-20",
+   "isNew": true,
+   "also": [
+    {
+     "source": "PPRA EPMS",
+     "url": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000083137E"
+    }
+   ]
+  },
+  {
+   "source": "PPRA EPMS",
+   "id": "PPRA EPMS:TS0000083138E",
+   "title": "International Media Rights (IMR) from January to March 2027",
+   "url": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000083138E",
+   "org": "Pakistan Cricket Board Procurement Department Pakistan Cricket Board (PCB) Lahore - Pakistan",
+   "province": "Federal",
+   "posted": "2026-12-20",
+   "closing": "2026-12-30",
+   "type": "Miscellaneous · D12288",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-20",
+   "isNew": true
+  },
+  {
+   "source": "PPRA EPMS",
+   "id": "PPRA EPMS:TS0000083139E",
+   "title": "NOTICE INVITING BIDS FOR THE SUPPLY OF PREMIUM QUALITY KINNOWS INCLUDING TREATMENT, PACKAGING, INLAND DELIVERY AND AIR SHIPMENT TO PAKISTAN’S MISSIONS ABROAD UNDER PRIME MINISTER KINNOW DIPLOMACY 2026",
+   "url": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000083139E",
+   "org": "Ministry of Commerce Trade Development Authority of Pakistan Karachi - Pakistan",
+   "province": "Federal",
+   "posted": "2026-12-20",
+   "closing": "2026-12-30",
+   "type": "Miscellaneous · TDAP/AFD/PM/2026-27",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-20",
+   "isNew": true
+  },
+  {
+   "source": "PPRA EPMS",
    "id": "PPRA EPMS:TS0000083100E",
    "title": "(147/27) HT Porcelain Bushing (10-200KVA)",
    "url": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000083100E",
@@ -50198,25 +50297,6 @@
   },
   {
    "source": "PakistanTender",
-   "id": "PakistanTender:32480",
-   "title": "Supply of Spares and Items by 301 Central Base Spares Depot EME",
-   "url": "https://pakistantender.com/tender/32480/supply-of-spares-and-items-by-301-central-base-spares-depot-eme",
-   "org": "301 Central Base Spares Depot, Directorate of Supplies and Transport, Pakistan Army",
-   "province": "Punjab",
-   "posted": "",
-   "closing": "2026-12-31",
-   "type": "Vehicle Spare parts 301 Central Base Spares Depot (CBSD) EME, Golra Road Rawalpindi, invites sealed bids for the supply of spares and items listed in Annexure 'A' under Inquiry…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-18",
-   "isNew": false
-  },
-  {
-   "source": "PakistanTender",
    "id": "PakistanTender:31911",
    "title": "Underground Optical Fiber Cable Network Laying for Smart Islamabad Initiative",
    "url": "https://pakistantender.com/tender/31911/underground-optical-fiber-cable-network-laying-for-smart-islamabad-initiative",
@@ -50282,6 +50362,25 @@
    "posted": "",
    "closing": "2026-12-31",
    "type": "Renovation",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-18",
+   "isNew": false
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:32480",
+   "title": "Supply of Spares and Items by 301 Central Base Spares Depot EME",
+   "url": "https://pakistantender.com/tender/32480/supply-of-spares-and-items-by-301-central-base-spares-depot-eme",
+   "org": "301 Central Base Spares Depot, Directorate of Supplies and Transport, Pakistan Army",
+   "province": "Punjab",
+   "posted": "",
+   "closing": "2026-12-31",
+   "type": "Vehicle Spare parts 301 Central Base Spares Depot (CBSD) EME, Golra Road Rawalpindi, invites sealed bids for the supply of spares and items listed in Annexure 'A' under Inquiry…",
    "relevant": false,
    "maybe": false,
    "score": 0,
@@ -52444,25 +52543,6 @@
   },
   {
    "source": "PakistanTender",
-   "id": "PakistanTender:31887",
-   "title": "Procurement of 132 kV D/C Steel Poles by IESCO",
-   "url": "https://pakistantender.com/tender/31887/procurement-of-132-kv-dc-steel-poles-by-iesco",
-   "org": "Islamabad Electric Supply Company (IESCO)",
-   "province": "Federal",
-   "posted": "",
-   "closing": "2027-01-04",
-   "type": "Transmission Lines IESCO invites international competitive bids for the procurement of 132 kV D/C steel poles (SPA, SPD, and SPG types) under reference ICB-08. The estimated…",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-14",
-   "isNew": false
-  },
-  {
-   "source": "PakistanTender",
    "id": "PakistanTender:31000",
    "title": "Consultancy Services for Project Management and Supervision Consultant of Naulong Integrated Water Resources Development Project (NIWRDP) Jhal Magsi, Balochistan, Pakistan.",
    "url": "https://pakistantender.com/tender/31000/consultancy-services-for-project-management-and-supervision-consultant-of-naulon",
@@ -52497,6 +52577,25 @@
    "category": "",
    "keywords": [],
    "first_seen": "2026-12-18",
+   "isNew": false
+  },
+  {
+   "source": "PakistanTender",
+   "id": "PakistanTender:31887",
+   "title": "Procurement of 132 kV D/C Steel Poles by IESCO",
+   "url": "https://pakistantender.com/tender/31887/procurement-of-132-kv-dc-steel-poles-by-iesco",
+   "org": "Islamabad Electric Supply Company (IESCO)",
+   "province": "Federal",
+   "posted": "",
+   "closing": "2027-01-04",
+   "type": "Transmission Lines IESCO invites international competitive bids for the procurement of 132 kV D/C steel poles (SPA, SPD, and SPG types) under reference ICB-08. The estimated…",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-14",
    "isNew": false
   },
   {
@@ -57482,126 +57581,6 @@
   },
   {
    "source": "EPADS Federal",
-   "id": "EPADS Federal:federal191589",
-   "title": "Upgradation and Renovation of Residences for Officials and Ministerial Staff",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/191589",
-   "org": "Pakistan Customs (Pakistan Customs)",
-   "province": "Federal",
-   "posted": "2026-11-10",
-   "closing": "",
-   "type": "Works Single Stage-Two Envelope",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-16",
-   "isNew": false
-  },
-  {
-   "source": "EPADS Federal",
-   "id": "EPADS Federal:federal231594",
-   "title": "PROVISION/REPLACEMENT OF MISCELLANEOUS ELECTRICAL FIXTURES IN HR DIRECTORATE & FINANCÉ DI...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/231594",
-   "org": "Jinnah International Airport - Pakistan Airports Authority (Pakistan Airports Authority (PAA))",
-   "province": "Federal",
-   "posted": "2026-12-10",
-   "closing": "",
-   "type": "Works Single Stage-One Envelope",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-16",
-   "isNew": false
-  },
-  {
-   "source": "EPADS Federal",
-   "id": "EPADS Federal:federal103138",
-   "title": "NCB-276 CONVERSION OF ISO BAY IN TO LINE BAY AND 01 NO.LINE BAY (NEW) IN 132 KV ISLAMGARH ...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/103138",
-   "org": "IESCO-PMU (Islamabad Electric Supply Company (IESCO))",
-   "province": "Federal",
-   "posted": "2026-12-09",
-   "closing": "",
-   "type": "Works Single Stage-One Envelope",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-16",
-   "isNew": false
-  },
-  {
-   "source": "EPADS Federal",
-   "id": "EPADS Federal:federal191481",
-   "title": "Security Infrastructure Enhancement and improvement of Sewerage & Drainage System at Sub-O...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/191481",
-   "org": "Pakistan Customs (Pakistan Customs)",
-   "province": "Federal",
-   "posted": "2026-11-18",
-   "closing": "",
-   "type": "Works Single Stage-Two Envelope",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-19",
-   "isNew": false,
-   "also": [
-    {
-     "source": "EPADS Federal",
-     "url": "https://epads.gov.pk/opportunities/federal/procurements/191469"
-    }
-   ]
-  },
-  {
-   "source": "EPADS Federal",
-   "id": "EPADS Federal:federal191580",
-   "title": "Upgradation of Sewerage and Drainage System at Custom House, Peshawar",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/191580",
-   "org": "Pakistan Customs (Pakistan Customs)",
-   "province": "Federal",
-   "posted": "2026-11-10",
-   "closing": "",
-   "type": "Works Single Stage-Two Envelope",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-16",
-   "isNew": false
-  },
-  {
-   "source": "EPADS Federal",
-   "id": "EPADS Federal:federal225750",
-   "title": "Renovation, Modernization and Architectural Face-Lifting of Existing Blocks 6 & 7 Within B...",
-   "url": "https://epads.gov.pk/opportunities/federal/procurements/225750",
-   "org": "State Life Insurance Corporation of Pakistan(SLIC) Real Estate Lahore (State Life Insurance Corporation of Pakistan (SLIC))",
-   "province": "Federal",
-   "posted": "2026-12-03",
-   "closing": "",
-   "type": "Works Single Stage-Two Envelope",
-   "relevant": false,
-   "maybe": false,
-   "score": 0,
-   "categories": [],
-   "category": "",
-   "keywords": [],
-   "first_seen": "2026-12-16",
-   "isNew": false
-  },
-  {
-   "source": "EPADS Federal",
    "id": "EPADS Federal:federal99583",
    "title": "Prequalification of firms for Civil & Miscellaneous works at TDAP, Karachi",
    "url": "https://epads.gov.pk/opportunities/federal/procurements/99583",
@@ -57618,6 +57597,31 @@
    "keywords": [],
    "first_seen": "2026-12-16",
    "isNew": false
+  },
+  {
+   "source": "EPADS Federal",
+   "id": "EPADS Federal:federal191469",
+   "title": "Security Infrastructure Enhancement and improvement of Sewerage & Drainage System at Sub-O...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/191469",
+   "org": "Pakistan Customs (Pakistan Customs)",
+   "province": "Federal",
+   "posted": "2026-11-18",
+   "closing": "",
+   "type": "Works Single Stage-Two Envelope",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-20",
+   "isNew": true,
+   "also": [
+    {
+     "source": "EPADS Federal",
+     "url": "https://epads.gov.pk/opportunities/federal/procurements/191481"
+    }
+   ]
   },
   {
    "source": "EPADS Federal",
@@ -57648,6 +57652,101 @@
    "posted": "2026-11-17",
    "closing": "",
    "type": "Works Single Stage-One Envelope",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-16",
+   "isNew": false
+  },
+  {
+   "source": "EPADS Federal",
+   "id": "EPADS Federal:federal191589",
+   "title": "Upgradation and Renovation of Residences for Officials and Ministerial Staff",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/191589",
+   "org": "Pakistan Customs (Pakistan Customs)",
+   "province": "Federal",
+   "posted": "2026-11-10",
+   "closing": "",
+   "type": "Works Single Stage-Two Envelope",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-16",
+   "isNew": false
+  },
+  {
+   "source": "EPADS Federal",
+   "id": "EPADS Federal:federal103138",
+   "title": "NCB-276 CONVERSION OF ISO BAY IN TO LINE BAY AND 01 NO.LINE BAY (NEW) IN 132 KV ISLAMGARH ...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/103138",
+   "org": "IESCO-PMU (Islamabad Electric Supply Company (IESCO))",
+   "province": "Federal",
+   "posted": "2026-12-09",
+   "closing": "",
+   "type": "Works Single Stage-One Envelope",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-16",
+   "isNew": false
+  },
+  {
+   "source": "EPADS Federal",
+   "id": "EPADS Federal:federal231594",
+   "title": "PROVISION/REPLACEMENT OF MISCELLANEOUS ELECTRICAL FIXTURES IN HR DIRECTORATE & FINANCÉ DI...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/231594",
+   "org": "Jinnah International Airport - Pakistan Airports Authority (Pakistan Airports Authority (PAA))",
+   "province": "Federal",
+   "posted": "2026-12-10",
+   "closing": "",
+   "type": "Works Single Stage-One Envelope",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-16",
+   "isNew": false
+  },
+  {
+   "source": "EPADS Federal",
+   "id": "EPADS Federal:federal225750",
+   "title": "Renovation, Modernization and Architectural Face-Lifting of Existing Blocks 6 & 7 Within B...",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/225750",
+   "org": "State Life Insurance Corporation of Pakistan(SLIC) Real Estate Lahore (State Life Insurance Corporation of Pakistan (SLIC))",
+   "province": "Federal",
+   "posted": "2026-12-03",
+   "closing": "",
+   "type": "Works Single Stage-Two Envelope",
+   "relevant": false,
+   "maybe": false,
+   "score": 0,
+   "categories": [],
+   "category": "",
+   "keywords": [],
+   "first_seen": "2026-12-16",
+   "isNew": false
+  },
+  {
+   "source": "EPADS Federal",
+   "id": "EPADS Federal:federal191580",
+   "title": "Upgradation of Sewerage and Drainage System at Custom House, Peshawar",
+   "url": "https://epads.gov.pk/opportunities/federal/procurements/191580",
+   "org": "Pakistan Customs (Pakistan Customs)",
+   "province": "Federal",
+   "posted": "2026-11-10",
+   "closing": "",
+   "type": "Works Single Stage-Two Envelope",
    "relevant": false,
    "maybe": false,
    "score": 0,
@@ -63143,7 +63242,7 @@
   }
  ],
  "notify_log": {
-  "at": "2026-12-20T17:04:31.151279+05:00",
+  "at": "2026-12-20T22:16:25.828202+05:00",
   "entries": []
  }
 }
